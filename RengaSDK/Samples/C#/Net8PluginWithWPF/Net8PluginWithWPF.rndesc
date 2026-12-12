@@ -1,0 +1,9 @@
+﻿<RengaPlugin>
+	<Name>Net8PluginWithWPF</Name>
+	<Version>1.0</Version>
+	<RequiredAPIVersion>2.49</RequiredAPIVersion>
+	<Vendor>Renga Software LLC</Vendor>
+	<Copyright>Copyright Renga Software LLC, 2025. All rights reserved.</Copyright>
+	<PluginFilename>Net8PluginWithWPF.dll</PluginFilename>
+	<PluginType>Net8</PluginType>
+</RengaPlugin>

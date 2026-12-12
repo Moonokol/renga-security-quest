@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Диагностический инструмент: read-only обход модели Renga через типизированный
+       COM-интероп. Только чтение, модель не изменяется. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PlatformTarget>x64</PlatformTarget>
+    <Platforms>x64</Platforms>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendPlatformToOutputPath>false</AppendPlatformToOutputPath>
+    <RollForward>LatestMajor</RollForward>
+    <AssemblyName>probe_model</AssemblyName>
+    <RootNamespace>ProbeModel</RootNamespace>
+    <StartupObject>ProbeModel.Program</StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="RengaCOMAPI.Interop">
+      <HintPath>..\..\lib\RengaCOMAPI.Interop.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

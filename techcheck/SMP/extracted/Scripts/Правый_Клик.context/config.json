@@ -1,0 +1,10 @@
+{
+	"Title": "Быстрые действия", 
+	"ViewType": "View3D", 
+	"ShowCase": "Scene",
+	"Items": [
+			"Подменю.folder",
+			"---",
+			"Кнопка ПК1.button"
+		]
+	}

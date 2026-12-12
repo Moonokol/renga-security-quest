@@ -1,0 +1,9 @@
+<RengaPlugin>
+  <Name>TechCheckHello</Name>
+  <Version>1.0</Version>
+  <Copyright>Copyright (c) 2026. Hackathon tech check.</Copyright>
+  <RequiredAPIVersion>2.50</RequiredAPIVersion>
+  <PluginFilename>TechCheckHello.dll</PluginFilename>
+  <Vendor>Hackathon Team</Vendor>
+  <PluginType>Net8</PluginType>
+</RengaPlugin>

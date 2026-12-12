@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <Platforms>x64</Platforms>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendPlatformToOutputPath>false</AppendPlatformToOutputPath>
+    <RollForward>LatestMajor</RollForward>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- COM interop for the Renga API.
+         NOTE: <COMFileReference> (ResolveComReference) is NOT supported by .NET Core MSBuild
+         (error MSB4803). The Renga samples therefore build with full MSBuild / Visual Studio.
+         For `dotnet build` we reference a pre-generated managed interop assembly produced once
+         from the type library:
+             TlbImp.exe RengaSDK\tlb\RengaCOMAPI.tlb /out:lib\RengaCOMAPI.Interop.dll /namespace:Renga /machine:X64
+         The original type library stays the single source of truth. -->
+    <Reference Include="RengaCOMAPI.Interop">
+      <HintPath>..\..\lib\RengaCOMAPI.Interop.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

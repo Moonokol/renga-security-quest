@@ -1,0 +1,8 @@
+[INFO] Vulnerable object detected: id=100016, encryption='None', issue=Missing Encryption.
+[INFO] Vulnerable object detected: id=100017, encryption='None', issue=Missing Encryption.
+[INFO] Audit complete: top_secret=4, vulnerable=2.
+[INFO] report.json: top_secret=4, vulnerable=2.
+[INFO] top_secret: id=100016, name='Стена: 200,00 мм'.
+[INFO] top_secret: id=100017, name='Стена: 200,00 мм'.
+[INFO] top_secret: id=100019, name='Стена: 200,00 мм'.
+[INFO] top_secret: id=100021, name='Стена: 200,00 мм'.

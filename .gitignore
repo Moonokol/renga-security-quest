@@ -1,0 +1,29 @@
+# Build output (IDE / compiler temporaries)
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Python temporaries (per submission requirements)
+__pycache__/
+.venv/
+*.pyc
+
+# Secrets - never commit real configuration (use .env.example)
+.env
+
+# Renga backup/temporary model files
+*.rnp~
+*.bak
+*.rnp.lock
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# NOTE: audit artifacts (*.json reports, *.sha256 checksums), execution logs,
+# demo backups (demo/backups/*.rnp) and tech-check screenshots are REQUIRED
+# deliverables and are intentionally NOT ignored.

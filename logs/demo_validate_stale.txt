@@ -1,0 +1,3 @@
+[STALE_VULNERABILITY] Объект id=100016 больше не уязвим — отчёт устарел или модель изменена.
+[STALE_VULNERABILITY] Объект id=100017 больше не уязвим — отчёт устарел или модель изменена.
+[ERROR] Validation failed: 2 issue(s).

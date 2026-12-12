@@ -1,0 +1,9 @@
+<RengaPlugin>
+ <Name>ModelViewEvents</Name>
+ <Version>1.0</Version>
+ <RequiredAPIVersion>2.46</RequiredAPIVersion>
+ <Vendor>Renga Software LLC</Vendor>
+ <Copyright>Copyright Renga Software LLC, 2026. All rights reserved.</Copyright>
+ <PluginFilename>ModelViewEvents.dll</PluginFilename>
+ <PluginType>Cpp</PluginType>
+</RengaPlugin>

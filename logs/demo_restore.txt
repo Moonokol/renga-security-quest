@@ -1,0 +1,2 @@
+[INFO] Model restored from backup; the previous state was saved as a safety copy.
+c:\Users\user\Desktop\renga_hackaton\hackaton\demo\backups\model_20261212_152747_219.rnp

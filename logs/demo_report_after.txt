@@ -1,0 +1,7 @@
+[INFO] Audit complete: top_secret=4, vulnerable=0.
+[INFO] report.json: top_secret=4, vulnerable=0.
+[INFO] top_secret: id=100016, name='Стена: 200,00 мм'.
+[INFO] top_secret: id=100017, name='Стена: 200,00 мм'.
+[INFO] top_secret: id=100019, name='Стена: 200,00 мм'.
+[INFO] top_secret: id=100021, name='Стена: 200,00 мм'.
+7a1d90ab80d35eb28ad183d0fbda2516cc271431350cd05acab5624112ea3daa

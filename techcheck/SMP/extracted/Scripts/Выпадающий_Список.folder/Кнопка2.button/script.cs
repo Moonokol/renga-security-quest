@@ -1,0 +1,1 @@
+MessageBox.Show("Открыт проект: " + RengaApp.Project.ProjectInfo.Name);

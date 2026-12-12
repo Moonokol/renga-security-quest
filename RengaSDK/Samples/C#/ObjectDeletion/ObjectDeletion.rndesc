@@ -1,0 +1,9 @@
+﻿<RengaPlugin>
+ <Name>ObjectDeletion (C#)</Name>
+ <Version>1.0</Version>
+ <RequiredAPIVersion>2.49</RequiredAPIVersion>
+ <Vendor>Renga Software LLC</Vendor>
+ <Copyright>Copyright Renga Software LLC, 2025. All rights reserved.</Copyright>
+ <PluginFilename>ObjectDeletion.dll</PluginFilename>
+ <PluginType>Net8</PluginType>
+</RengaPlugin>

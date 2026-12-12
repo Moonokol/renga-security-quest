@@ -1,0 +1,3 @@
+[PROPERTY_CHANGED] Объект id=100016, свойство Encryption_Status: 'None' → 'AES-256'.
+[PROPERTY_CHANGED] Объект id=100017, свойство Encryption_Status: 'None' → 'AES-256'.
+[INFO] Differences found: 2.

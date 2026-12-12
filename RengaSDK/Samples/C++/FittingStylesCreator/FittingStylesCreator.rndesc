@@ -1,0 +1,8 @@
+<RengaPlugin>
+  <Name>Fitting Styles Creator (С++)</Name>
+  <Version>1.0</Version>
+  <Copyright>Copyright Renga Software LLC, 2024. All rights reserved.</Copyright>
+  <RequiredAPIVersion>2.49</RequiredAPIVersion>
+  <PluginFilename>FittingStylesCreator.rne</PluginFilename>
+  <Vendor>Renga Software LLC</Vendor>
+</RengaPlugin>

@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RengaSecurity.Cli/RengaSecurity.Cli.csproj" />
+    <Project Path="src/RengaSecurity.Core/RengaSecurity.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RengaSecurity.Tests/RengaSecurity.Tests.csproj" />
+  </Folder>
+</Solution>

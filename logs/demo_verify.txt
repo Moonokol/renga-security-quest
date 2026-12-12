@@ -1,0 +1,2 @@
+[INFO] Integrity verified: the report matches its checksum.
+OK

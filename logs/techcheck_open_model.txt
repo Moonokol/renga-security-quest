@@ -1,0 +1,3 @@
+[INFO] Connected to Renga Professional 9.4.34553.0.
+[INFO] Active project: True.
+[INFO] Objects in model: 14.

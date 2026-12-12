@@ -1,0 +1,8 @@
+{
+	"Title": "Моя панель",
+	"ViewType": "View3D",
+  	"Items": [
+			"Панель.folder",
+			"Кнопка ПД1.button"
+		]
+}

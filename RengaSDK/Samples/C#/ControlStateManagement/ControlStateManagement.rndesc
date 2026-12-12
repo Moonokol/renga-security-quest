@@ -1,0 +1,9 @@
+﻿<RengaPlugin>
+	<Name>Control State Management (C#)</Name>
+	<Version>1.0</Version>
+	<RequiredAPIVersion>2.49</RequiredAPIVersion>
+	<Vendor>Renga Software LLC</Vendor>
+	<Copyright>Copyright Renga Software LLC, 2018. All rights reserved.</Copyright>
+	<PluginFilename>ControlStateManagement.dll</PluginFilename>
+	<PluginType>Net</PluginType>
+</RengaPlugin>
