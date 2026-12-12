@@ -1,9 +1,0 @@
-﻿<RengaPlugin>
-	<Name>Net8PluginWithWindowsForms</Name>
-	<Version>1.0</Version>
-	<RequiredAPIVersion>2.49</RequiredAPIVersion>
-	<Vendor>Renga Software LLC</Vendor>
-	<Copyright>Copyright Renga Software LLC, 2025. All rights reserved.</Copyright>
-	<PluginFilename>Net8PluginWithWindowsForms.dll</PluginFilename>
-	<PluginType>Net8</PluginType>
-</RengaPlugin>

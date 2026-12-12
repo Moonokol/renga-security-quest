@@ -1,9 +1,0 @@
-﻿<RengaPlugin>
-	<Name>Model Object Quantities (C#)</Name>
-	<Version>1.0</Version>
-	<RequiredAPIVersion>2.49</RequiredAPIVersion>
-	<Vendor>Renga Software LLC</Vendor>
-	<Copyright>Copyright Renga Software LLC, 2018. All rights reserved.</Copyright>
-	<PluginFilename>ModelObjectQuantities.dll</PluginFilename>
-	<PluginType>Net</PluginType>
-</RengaPlugin>

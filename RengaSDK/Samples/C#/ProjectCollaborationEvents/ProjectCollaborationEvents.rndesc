@@ -1,9 +1,0 @@
-﻿<RengaPlugin>
- <Name>ProjectCollaborationEvents</Name>
- <Version>1.0</Version>
- <RequiredAPIVersion>2.50</RequiredAPIVersion>
- <Vendor>Renga Software LLC</Vendor>
- <Copyright>Copyright Renga Software LLC, 2026. All rights reserved.</Copyright>
- <PluginFilename>ProjectCollaborationEvents.dll</PluginFilename>
- <PluginType>Net8</PluginType>
-</RengaPlugin>

@@ -1,8 +1,0 @@
-<RengaPlugin>
-  <Name>Visual style and visibility (С++)</Name>
-  <Version>1.0</Version>
-  <Copyright>Copyright Renga Software LLC, 2018. All rights reserved.</Copyright>
-  <RequiredAPIVersion>2.49</RequiredAPIVersion>
-  <PluginFilename>VisualStyleAndVisibility.rne</PluginFilename>
-  <Vendor>Renga Software LLC</Vendor>
-</RengaPlugin>
